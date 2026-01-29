@@ -1,1 +1,1 @@
-console.log("Production version v1.0");
+console.log("Checkout feature in progress");
